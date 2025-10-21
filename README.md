@@ -1,21 +1,26 @@
-# Creating C programs in Codio
+# Lab 4 – Intraprocess Communication using TCP Sockets  
+**Student:** Nathnael Bereketab  
 
-### Make a new file
-Use **File > New File...** or right-click in the file tree to create a new file. You can right-click in the file tree to rename or delete files.
+---
 
-As Codio detects which file is in focus, simply put your cursor into whichever code editor you want to compile and run.
+## Overview
+This lab demonstrates intraprocess communication using **TCP sockets** in C.  
+The project implements a  client-server architecture where the server maintains a linked list and the client sends commands to manipulate it.  
 
-### Compile, Run or Both
-Use the Run button (that looks like a Rocketship) to Compile and Run the file your cursor is in.
+The server listens for connections, processes linked list operations requested by the client, and sends responses back over the network.
 
-![](https://global.codio.com/platform/readme.resources/RunMenuJava.png)
+---
+## How to Compile and Run
 
-Use the drop-down arrow to the right of the "Compile & Run" option to change the button to just Compile or just Run.
+### Compile
+```bash
+make serv
+make cli
 
-### Debug your Code
-Use the "Debug Current File" on the far right of the top menu bar to launch the debugger targeting the file your cursor is in.
+### Run Server
+In one terminal:
+./serv
 
-### Reconfigure your Panels for easier development
-Use the **View > Panels** menu on the top tool bar to segment your screen.
-
-Simply drag the tab of the file or terminal (the part with the name) you want to move into the new panel.
+### Run Client
+In a second terminal:
+./cli
